@@ -1,0 +1,38 @@
+body{
+    background:#0f172a;
+    font-family:Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.chat-container{
+    width:400px;
+    background:#1e293b;
+    padding:20px;
+    border-radius:20px;
+    color:white;
+}
+
+#chat-box{
+    height:400px;
+    overflow-y:auto;
+    margin-bottom:15px;
+}
+
+input{
+    width:70%;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    background:#3b82f6;
+    color:white;
+    cursor:pointer;
+}
